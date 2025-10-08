@@ -1,0 +1,6 @@
+@SR.Bridge.API_HostAddress = http://localhost:5250
+
+GET {{SR.Bridge.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

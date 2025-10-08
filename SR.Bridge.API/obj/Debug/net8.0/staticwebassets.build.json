@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "0tSmIC9JWf4KoVBZq6o3qOSe6baz+nbpQNJS/8jxQQk=",
+  "Source": "SR.Bridge.API",
+  "BasePath": "_content/SR.Bridge.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
